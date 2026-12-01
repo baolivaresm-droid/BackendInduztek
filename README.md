@@ -103,7 +103,7 @@ En Windows:
 mvnw.cmd test
 ```
 
-Las pruebas usan H2 en memoria y no requieren MySQL. JaCoCo genera `target/site/jacoco/index.html`; la meta académica es **80%**, a verificar con el reporte.
+Las pruebas usan H2 en memoria y no requieren MySQL. JaCoCo genera `target/site/jacoco/index.html`
 
 Arranque con H2 sin MySQL:
 
